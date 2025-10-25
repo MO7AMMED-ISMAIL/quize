@@ -1,0 +1,414 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the correct syntax to output 'Hello World' in C++?",
+      "options": [
+        "printf('Hello World');",
+        "cout << 'Hello World';",
+        "Console.WriteLine('Hello World');",
+        "print('Hello World');"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Which header file is required for using cout?",
+      "options": ["<stdio.h>", "<iostream>", "<string>", "<conio.h>"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "What is the correct way to declare a class in C++?",
+      "options": ["class MyClass {}", "Class MyClass {}", "define class MyClass", "struct MyClass"],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "Which operator is used for dynamic memory allocation in C++?",
+      "options": ["malloc", "new", "alloc", "create"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "What is the correct way to create a reference in C++?",
+      "options": ["int &ref = var;", "int *ref = var;", "int ref = &var;", "ref int = var;"],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "Which access specifier is default for class members?",
+      "options": ["public", "private", "protected", "internal"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "question": "What is the correct syntax for a constructor?",
+      "options": ["void ClassName()", "ClassName()", "constructor ClassName()", "new ClassName()"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "question": "Which keyword is used for inheritance in C++?",
+      "options": ["extends", "inherits", ":", "->"],
+      "correctAnswer": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "What is the correct file extension for C++ source files?",
+      "options": [".c", ".cpp", ".h", ".cxx"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "question": "Which operator is used to access class members through a pointer?",
+      "options": [".", "->", "::", "*"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "question": "What is function overloading?",
+      "options": [
+        "Multiple functions with same name but different parameters",
+        "A function calling itself",
+        "A function with multiple return types",
+        "A function with no parameters"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is the purpose of a destructor?",
+      "options": [
+        "Create objects",
+        "Clean up resources when object is destroyed",
+        "Initialize variables",
+        "Copy objects"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "What is the difference between struct and class in C++?",
+      "options": [
+        "No difference",
+        "Default access specifier (public vs private)",
+        "Struct cannot have methods",
+        "Class is faster"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "question": "What is a virtual function?",
+      "options": [
+        "A function that doesn't exist",
+        "A function that can be overridden in derived classes",
+        "A function without implementation",
+        "A static function"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "What is the purpose of the 'this' pointer?",
+      "options": [
+        "Points to current object",
+        "Points to parent class",
+        "Points to next object",
+        "Points to static members"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "question": "What is operator overloading?",
+      "options": [
+        "Using too many operators",
+        "Defining custom behavior for operators",
+        "Overloading functions",
+        "Creating new operators"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "question": "What is the difference between delete and delete[]?",
+      "options": [
+        "No difference",
+        "delete for single object, delete[] for arrays",
+        "delete[] is faster",
+        "delete is deprecated"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "question": "What is a copy constructor?",
+      "options": [
+        "A constructor that copies code",
+        "A constructor that creates a copy of an object",
+        "A constructor with no parameters",
+        "A static constructor"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 19,
+      "question": "What is the purpose of the 'const' keyword after a member function?",
+      "options": [
+        "Makes function constant",
+        "Indicates function doesn't modify object state",
+        "Makes function static",
+        "Prevents function overriding"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "What is multiple inheritance?",
+      "options": [
+        "A class inheriting from multiple classes",
+        "Multiple classes inheriting from one class",
+        "A class with multiple constructors",
+        "A class with multiple objects"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "question": "What is the purpose of namespace?",
+      "options": ["Name variables", "Avoid naming conflicts", "Create classes", "Define functions"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 22,
+      "question": "What is a friend function?",
+      "options": [
+        "A function that is friendly",
+        "A function that can access private members of a class",
+        "A public function",
+        "A virtual function"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 23,
+      "question": "What is the difference between public, private, and protected inheritance?",
+      "options": [
+        "No difference",
+        "Controls access to base class members in derived class",
+        "Controls speed",
+        "Controls memory usage"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 24,
+      "question": "What is a template in C++?",
+      "options": ["A design pattern", "A way to write generic code", "A class blueprint", "A function prototype"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 25,
+      "question": "What is the purpose of the 'explicit' keyword?",
+      "options": [
+        "Makes code explicit",
+        "Prevents implicit type conversions",
+        "Makes function public",
+        "Enables explicit instantiation"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 26,
+      "question": "What is RAII (Resource Acquisition Is Initialization)?",
+      "options": [
+        "A design pattern",
+        "A technique where resource lifetime is tied to object lifetime",
+        "A memory allocation method",
+        "A compiler optimization"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 27,
+      "question": "What is the difference between shallow copy and deep copy?",
+      "options": [
+        "No difference",
+        "Shallow copies pointers, deep copies pointed-to data",
+        "Shallow is faster",
+        "Deep is deprecated"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 28,
+      "question": "What is a pure virtual function?",
+      "options": [
+        "A very clean function",
+        "A virtual function with no implementation (= 0)",
+        "A function that returns void",
+        "A static virtual function"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 29,
+      "question": "What is the diamond problem in multiple inheritance?",
+      "options": [
+        "A syntax error",
+        "Ambiguity when a class inherits from two classes with a common base",
+        "A memory leak",
+        "A compilation error"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 30,
+      "question": "What is the purpose of move semantics (C++11)?",
+      "options": [
+        "Move code around",
+        "Transfer resources instead of copying",
+        "Move objects in memory",
+        "Relocate functions"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 31,
+      "question": "What is the difference between std::unique_ptr and std::shared_ptr?",
+      "options": [
+        "No difference",
+        "unique_ptr has exclusive ownership, shared_ptr allows shared ownership",
+        "unique_ptr is faster",
+        "shared_ptr is deprecated"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 32,
+      "question": "What is template specialization?",
+      "options": [
+        "Making templates special",
+        "Providing specific implementation for particular types",
+        "Optimizing templates",
+        "Removing templates"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 33,
+      "question": "What is the purpose of the 'mutable' keyword?",
+      "options": [
+        "Makes variable changeable",
+        "Allows modification of member in const member function",
+        "Makes variable global",
+        "Enables mutation"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 34,
+      "question": "What is SFINAE (Substitution Failure Is Not An Error)?",
+      "options": ["A compiler error", "A template metaprogramming technique", "A runtime error", "A debugging tool"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 35,
+      "question": "What is the purpose of std::forward?",
+      "options": [
+        "Forward declare functions",
+        "Perfect forwarding in templates",
+        "Move objects forward",
+        "Advance iterators"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 36,
+      "question": "What is the difference between override and final?",
+      "options": [
+        "No difference",
+        "override marks overridden function, final prevents further overriding",
+        "override is deprecated",
+        "final is faster"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 37,
+      "question": "What is a lambda expression in C++11?",
+      "options": ["A Greek letter", "An anonymous function object", "A template", "A macro"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 38,
+      "question": "What is the purpose of constexpr?",
+      "options": [
+        "Constant expression",
+        "Enables compile-time evaluation",
+        "Makes variable constant",
+        "Optimizes code"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 39,
+      "question": "What is the difference between std::vector and std::array?",
+      "options": ["No difference", "vector is dynamic, array is fixed-size", "vector is faster", "array is deprecated"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 40,
+      "question": "What is the purpose of variadic templates?",
+      "options": [
+        "Variable templates",
+        "Templates accepting variable number of arguments",
+        "Varying template types",
+        "Template variations"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    }
+  ]
+}

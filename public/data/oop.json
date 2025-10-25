@@ -1,0 +1,454 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does OOP stand for?",
+      "options": [
+        "Object-Oriented Programming",
+        "Object-Oriented Process",
+        "Operational Object Programming",
+        "Organized Object Protocol"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Which of the following is NOT a pillar of OOP?",
+      "options": ["Encapsulation", "Inheritance", "Polymorphism", "Compilation"],
+      "correctAnswer": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "What is a class in OOP?",
+      "options": ["A function", "A blueprint for creating objects", "A variable", "A data type"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "What is an object in OOP?",
+      "options": ["A class definition", "An instance of a class", "A method", "A variable"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "What is encapsulation?",
+      "options": [
+        "Hiding implementation details",
+        "Creating multiple classes",
+        "Inheriting properties",
+        "Overloading methods"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "What is inheritance in OOP?",
+      "options": [
+        "Creating new objects",
+        "A class acquiring properties from another class",
+        "Hiding data",
+        "Overriding methods"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "question": "What is polymorphism?",
+      "options": ["Having multiple classes", "The ability to take many forms", "Creating objects", "Hiding methods"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "question": "What is abstraction in OOP?",
+      "options": [
+        "Showing all details",
+        "Hiding complex implementation and showing only essential features",
+        "Creating abstract art",
+        "Deleting code"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "What is a constructor?",
+      "options": [
+        "A method that destroys objects",
+        "A special method called when an object is created",
+        "A variable",
+        "A class"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "question": "What is a destructor?",
+      "options": [
+        "A method that creates objects",
+        "A method called when an object is destroyed",
+        "A variable",
+        "A class"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "question": "What is method overloading?",
+      "options": [
+        "Having too many methods",
+        "Multiple methods with the same name but different parameters",
+        "Deleting methods",
+        "Hiding methods"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is method overriding?",
+      "options": [
+        "Deleting a method",
+        "Redefining a parent class method in a child class",
+        "Creating new methods",
+        "Hiding methods"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "What is an interface?",
+      "options": [
+        "A class with implementation",
+        "A contract that defines methods without implementation",
+        "A variable",
+        "A function"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "question": "What is an abstract class?",
+      "options": ["A class that cannot be instantiated", "A regular class", "A final class", "A static class"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "What is the difference between a class and an object?",
+      "options": [
+        "No difference",
+        "Class is a blueprint, object is an instance",
+        "Object is a blueprint, class is an instance",
+        "They are the same"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "question": "What is composition in OOP?",
+      "options": [
+        "Writing code",
+        "A 'has-a' relationship between classes",
+        "A 'is-a' relationship",
+        "Deleting classes"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "question": "What is aggregation?",
+      "options": [
+        "A strong 'has-a' relationship",
+        "A weak 'has-a' relationship where objects can exist independently",
+        "An 'is-a' relationship",
+        "No relationship"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "question": "What is a static method?",
+      "options": [
+        "A method that doesn't move",
+        "A method that belongs to the class rather than instances",
+        "A private method",
+        "A final method"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 19,
+      "question": "What is a virtual method?",
+      "options": [
+        "A method that doesn't exist",
+        "A method that can be overridden in derived classes",
+        "A static method",
+        "A private method"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "What is multiple inheritance?",
+      "options": [
+        "Inheriting from one class",
+        "A class inheriting from multiple parent classes",
+        "Creating multiple objects",
+        "Having multiple methods"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "question": "What is the purpose of access modifiers?",
+      "options": ["To modify code", "To control access to class members", "To delete members", "To create members"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 22,
+      "question": "What does 'public' access modifier mean?",
+      "options": [
+        "Accessible only within the class",
+        "Accessible from anywhere",
+        "Accessible only in derived classes",
+        "Not accessible"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 23,
+      "question": "What does 'private' access modifier mean?",
+      "options": [
+        "Accessible from anywhere",
+        "Accessible only within the class",
+        "Accessible in derived classes",
+        "Not accessible at all"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 24,
+      "question": "What does 'protected' access modifier mean?",
+      "options": [
+        "Accessible from anywhere",
+        "Accessible only within the class and derived classes",
+        "Not accessible",
+        "Accessible only outside the class"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 25,
+      "question": "What is a getter method?",
+      "options": [
+        "A method that sets values",
+        "A method that retrieves private member values",
+        "A method that deletes values",
+        "A constructor"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 26,
+      "question": "What is the diamond problem in multiple inheritance?",
+      "options": [
+        "A problem with diamonds",
+        "Ambiguity when a class inherits from two classes with a common ancestor",
+        "A syntax error",
+        "A memory leak"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 27,
+      "question": "What is the Liskov Substitution Principle?",
+      "options": [
+        "Objects should be replaceable with instances of their subtypes",
+        "Classes should be final",
+        "Methods should be private",
+        "Inheritance should be avoided"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 28,
+      "question": "What is the Open/Closed Principle?",
+      "options": [
+        "Classes should be open and closed",
+        "Software entities should be open for extension but closed for modification",
+        "All methods should be public",
+        "All classes should be abstract"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 29,
+      "question": "What is the Single Responsibility Principle?",
+      "options": [
+        "A class should have only one method",
+        "A class should have only one reason to change",
+        "A class should have one instance",
+        "A class should inherit from one parent"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 30,
+      "question": "What is the Interface Segregation Principle?",
+      "options": [
+        "Interfaces should be separated",
+        "Clients should not be forced to depend on interfaces they don't use",
+        "All interfaces should be combined",
+        "Interfaces should be avoided"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 31,
+      "question": "What is the Dependency Inversion Principle?",
+      "options": [
+        "High-level modules should depend on low-level modules",
+        "High-level modules should depend on abstractions, not concrete implementations",
+        "Dependencies should be avoided",
+        "All classes should be dependent"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 32,
+      "question": "What is a design pattern?",
+      "options": [
+        "A decorative pattern",
+        "A reusable solution to a commonly occurring problem",
+        "A syntax rule",
+        "A compiler optimization"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 33,
+      "question": "What is the Singleton pattern?",
+      "options": [
+        "A pattern with one method",
+        "A pattern that ensures a class has only one instance",
+        "A pattern for multiple instances",
+        "A pattern for inheritance"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 34,
+      "question": "What is the Factory pattern?",
+      "options": [
+        "A pattern for creating factories",
+        "A pattern for creating objects without specifying exact class",
+        "A pattern for deleting objects",
+        "A pattern for inheritance"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 35,
+      "question": "What is the Observer pattern?",
+      "options": [
+        "A pattern for watching code",
+        "A pattern where objects are notified of changes in other objects",
+        "A pattern for debugging",
+        "A pattern for optimization"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 36,
+      "question": "What is cohesion in OOP?",
+      "options": [
+        "How classes stick together",
+        "How closely related responsibilities of a class are",
+        "How many classes exist",
+        "How inheritance works"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 37,
+      "question": "What is coupling in OOP?",
+      "options": [
+        "Connecting classes",
+        "The degree of interdependence between classes",
+        "Creating objects",
+        "Deleting classes"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 38,
+      "question": "What is the difference between composition and inheritance?",
+      "options": [
+        "No difference",
+        "Composition is 'has-a', inheritance is 'is-a'",
+        "Composition is 'is-a', inheritance is 'has-a'",
+        "They are the same"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 39,
+      "question": "What is late binding (dynamic binding)?",
+      "options": [
+        "Binding that happens late",
+        "Method calls resolved at runtime",
+        "Method calls resolved at compile time",
+        "A type of inheritance"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 40,
+      "question": "What is early binding (static binding)?",
+      "options": [
+        "Binding that happens early",
+        "Method calls resolved at compile time",
+        "Method calls resolved at runtime",
+        "A type of polymorphism"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    }
+  ]
+}

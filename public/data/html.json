@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "High Tech Modern Language",
+        "Home Tool Markup Language",
+        "Hyperlinks and Text Markup Language"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Which HTML tag is used to define the largest heading?",
+      "options": ["<heading>", "<h6>", "<h1>", "<head>"],
+      "correctAnswer": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "Which tag is used to create a hyperlink?",
+      "options": ["<link>", "<a>", "<href>", "<url>"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "Which attribute specifies the destination of a link?",
+      "options": ["src", "href", "link", "url"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "Which tag is used to insert an image?",
+      "options": ["<image>", "<img>", "<picture>", "<src>"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "Which tag is used to create an unordered list?",
+      "options": ["<ol>", "<ul>", "<list>", "<li>"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "question": "Which tag is used to define a paragraph?",
+      "options": ["<para>", "<p>", "<paragraph>", "<text>"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "question": "What is the correct HTML element for inserting a line break?",
+      "options": ["<break>", "<br>", "<lb>", "<newline>"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "Which tag is used to define the document type?",
+      "options": ["<doctype>", "<!DOCTYPE>", "<html>", "<type>"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "question": "Which HTML attribute is used to define inline styles?",
+      "options": ["class", "style", "css", "styles"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "question": "Which tag is used to define a table row?",
+      "options": ["<tr>", "<td>", "<row>", "<table-row>"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is the purpose of the <meta> tag?",
+      "options": ["Define metadata", "Create links", "Insert images", "Define styles"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "Which attribute is used to specify that an input field must be filled?",
+      "options": ["validate", "required", "mandatory", "needed"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "question": "Which tag is used to define a form?",
+      "options": ["<form>", "<input>", "<submit>", "<field>"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "What is the correct HTML for creating a checkbox?",
+      "options": ["<input type='check'>", "<input type='checkbox'>", "<checkbox>", "<check>"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "question": "Which tag is used to define a dropdown list?",
+      "options": ["<list>", "<dropdown>", "<select>", "<option>"],
+      "correctAnswer": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "question": "What is the purpose of the alt attribute in <img> tag?",
+      "options": ["Alternative text if image cannot be displayed", "Image alignment", "Image size", "Image border"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "question": "Which tag is used to define a section in HTML5?",
+      "options": ["<div>", "<section>", "<part>", "<segment>"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 19,
+      "question": "What is the correct HTML for creating a text area?",
+      "options": ["<input type='textarea'>", "<textarea>", "<textbox>", "<text>"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "Which attribute specifies where to open the linked document?",
+      "options": ["target", "window", "open", "destination"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "question": "Which HTML5 tag is used to play video files?",
+      "options": ["<movie>", "<video>", "<media>", "<film>"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 22,
+      "question": "What is the purpose of the <canvas> element?",
+      "options": ["Display images", "Draw graphics via JavaScript", "Create forms", "Define sections"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 23,
+      "question": "Which tag is used to define navigation links?",
+      "options": ["<navigation>", "<nav>", "<links>", "<menu>"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 24,
+      "question": "What is the correct HTML for creating a radio button?",
+      "options": ["<input type='radio'>", "<radio>", "<input type='button'>", "<button type='radio'>"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 25,
+      "question": "Which attribute is used to merge table cells horizontally?",
+      "options": ["rowspan", "colspan", "merge", "span"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 26,
+      "question": "What is the purpose of the data-* attributes in HTML5?",
+      "options": ["Store data", "Store custom data private to the page", "Define data types", "Validate data"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 27,
+      "question": "Which HTML5 element is used for date and time?",
+      "options": ["<datetime>", "<time>", "<date>", "<calendar>"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 28,
+      "question": "What is the purpose of the <template> tag?",
+      "options": [
+        "Create templates",
+        "Hold client-side content not rendered on page load",
+        "Define page structure",
+        "Import templates"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 29,
+      "question": "Which attribute makes an element editable?",
+      "options": ["editable", "contenteditable", "edit", "modify"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 30,
+      "question": "What is the purpose of the <picture> element?",
+      "options": [
+        "Display pictures",
+        "Provide multiple image sources for responsive images",
+        "Create image galleries",
+        "Edit images"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 31,
+      "question": "Which HTML5 input type is used for email addresses?",
+      "options": ["<input type='mail'>", "<input type='email'>", "<input type='e-mail'>", "<input type='address'>"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 32,
+      "question": "What is the purpose of the <details> element?",
+      "options": [
+        "Show details",
+        "Create disclosure widget that can be toggled",
+        "Display metadata",
+        "Define sections"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 33,
+      "question": "Which attribute is used to specify the character encoding?",
+      "options": ["encoding", "charset", "char", "encode"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 34,
+      "question": "What is the purpose of the <dialog> element?",
+      "options": ["Create dialogs", "Define a dialog box or window", "Show messages", "Create popups"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 35,
+      "question": "Which attribute is used to specify the MIME type of a script?",
+      "options": ["type", "mime", "script-type", "content-type"],
+      "correctAnswer": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 36,
+      "question": "What is the purpose of the <output> element?",
+      "options": ["Display output", "Represent result of a calculation", "Show results", "Print data"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 37,
+      "question": "Which attribute is used to specify that a script should be executed asynchronously?",
+      "options": ["async", "defer", "asynchronous", "parallel"],
+      "correctAnswer": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 38,
+      "question": "What is the purpose of the <progress> element?",
+      "options": ["Show progress", "Represent completion progress of a task", "Display loading", "Show status"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 39,
+      "question": "Which attribute is used to specify the relationship between documents?",
+      "options": ["relation", "rel", "relationship", "link"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 40,
+      "question": "What is the purpose of the <datalist> element?",
+      "options": ["List data", "Provide predefined options for input controls", "Create lists", "Define data"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    }
+  ]
+}

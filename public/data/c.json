@@ -1,0 +1,354 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the correct syntax to output 'Hello World' in C?",
+      "options": [
+        "echo('Hello World');",
+        "printf('Hello World');",
+        "Console.WriteLine('Hello World');",
+        "print('Hello World');"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Which header file is required for using printf() function?",
+      "options": ["<stdlib.h>", "<string.h>", "<stdio.h>", "<math.h>"],
+      "correctAnswer": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "What is the size of int data type in C (on most systems)?",
+      "options": ["2 bytes", "4 bytes", "8 bytes", "1 byte"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "Which operator is used to access the address of a variable?",
+      "options": ["*", "&", "#", "@"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "What is the correct way to declare a pointer in C?",
+      "options": ["int ptr;", "int *ptr;", "int &ptr;", "pointer int ptr;"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "Which loop is guaranteed to execute at least once?",
+      "options": ["for loop", "while loop", "do-while loop", "foreach loop"],
+      "correctAnswer": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "question": "What is the output of: printf('%d', 5 + 3 * 2);",
+      "options": ["16", "11", "13", "10"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "question": "Which keyword is used to define a constant in C?",
+      "options": ["constant", "const", "define", "final"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "What is the correct file extension for C source files?",
+      "options": [".cpp", ".c", ".h", ".txt"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "question": "Which function is used to read a string in C?",
+      "options": ["read()", "scanf()", "gets()", "input()"],
+      "correctAnswer": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "question": "What does the 'break' statement do in a loop?",
+      "options": ["Pauses the loop", "Exits the loop", "Skips to next iteration", "Restarts the loop"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is the purpose of malloc() function?",
+      "options": ["Free memory", "Allocate memory dynamically", "Copy memory", "Compare memory"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "Which of the following is not a valid C variable name?",
+      "options": ["_var", "var_1", "1var", "var1"],
+      "correctAnswer": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "question": "What is the return type of main() function?",
+      "options": ["void", "int", "char", "float"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "Which operator has the highest precedence?",
+      "options": ["+", "*", "()", "="],
+      "correctAnswer": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "question": "What is the purpose of the 'static' keyword for variables?",
+      "options": [
+        "Makes variable constant",
+        "Preserves variable value between function calls",
+        "Makes variable global",
+        "Prevents variable modification"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "question": "What is a structure in C?",
+      "options": ["A loop construct", "A user-defined data type", "A function", "A pointer type"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "question": "Which function is used to compare two strings?",
+      "options": ["compare()", "strcmp()", "strcompare()", "equals()"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 19,
+      "question": "What is the output of: printf('%d', sizeof(char));",
+      "options": ["1", "2", "4", "8"],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "Which header file contains file handling functions?",
+      "options": ["<file.h>", "<stdio.h>", "<fstream.h>", "<io.h>"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "question": "What is the difference between ++i and i++?",
+      "options": [
+        "No difference",
+        "++i increments before use, i++ increments after use",
+        "++i is faster",
+        "i++ is deprecated"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 22,
+      "question": "What is a dangling pointer?",
+      "options": [
+        "A null pointer",
+        "A pointer pointing to freed memory",
+        "An uninitialized pointer",
+        "A pointer to pointer"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 23,
+      "question": "Which function is used to free dynamically allocated memory?",
+      "options": ["delete()", "free()", "remove()", "clear()"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 24,
+      "question": "What is the purpose of typedef?",
+      "options": ["Define a new type", "Create an alias for existing type", "Declare a variable", "Define a function"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 25,
+      "question": "What is the output of: printf('%d', 10 % 3);",
+      "options": ["3", "1", "0", "10"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 26,
+      "question": "What is the purpose of the volatile keyword?",
+      "options": ["Prevents optimization", "Makes variable constant", "Increases speed", "Allocates memory"],
+      "correctAnswer": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 27,
+      "question": "What is the difference between calloc() and malloc()?",
+      "options": ["No difference", "calloc initializes memory to zero", "malloc is faster", "calloc is deprecated"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 28,
+      "question": "What is a function pointer in C?",
+      "options": [
+        "A pointer to a function",
+        "A function that returns a pointer",
+        "A pointer inside a function",
+        "An array of functions"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 29,
+      "question": "What is the purpose of the extern keyword?",
+      "options": [
+        "Declares a variable defined elsewhere",
+        "Makes variable external",
+        "Exports a function",
+        "Imports a library"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 30,
+      "question": "What is the output of: int a = 5; printf('%d', a++ + ++a);",
+      "options": ["11", "12", "13", "Undefined behavior"],
+      "correctAnswer": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 31,
+      "question": "What is a union in C?",
+      "options": [
+        "A type that can hold multiple values simultaneously",
+        "A type where all members share the same memory",
+        "A combination of structures",
+        "A special array"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 32,
+      "question": "What is the purpose of the register keyword?",
+      "options": [
+        "Registers a variable",
+        "Suggests storing variable in CPU register",
+        "Makes variable global",
+        "Protects variable"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 33,
+      "question": "What is the difference between #include <file.h> and #include 'file.h'?",
+      "options": [
+        "No difference",
+        "Angle brackets search system directories first",
+        "Quotes are deprecated",
+        "Angle brackets are faster"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 34,
+      "question": "What is a memory leak?",
+      "options": ["Memory corruption", "Allocated memory not freed", "Stack overflow", "Buffer overflow"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 35,
+      "question": "What is the purpose of the restrict keyword (C99)?",
+      "options": [
+        "Restricts access",
+        "Hints that pointer is the only way to access object",
+        "Prevents modification",
+        "Limits scope"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 36,
+      "question": "What is the output of: char *p = 'hello'; printf('%c', *(p+1));",
+      "options": ["h", "e", "l", "o"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 37,
+      "question": "What is the difference between array and pointer?",
+      "options": [
+        "No difference",
+        "Array is a constant pointer",
+        "Pointer can be reassigned, array name cannot",
+        "Arrays are faster"
+      ],
+      "correctAnswer": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 38,
+      "question": "What is the purpose of inline functions?",
+      "options": [
+        "Suggests compiler to insert function code at call site",
+        "Makes function faster",
+        "Makes function global",
+        "Prevents recursion"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 39,
+      "question": "What is the difference between struct and union?",
+      "options": [
+        "No difference",
+        "Struct members have separate memory, union members share memory",
+        "Union is deprecated",
+        "Struct is faster"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 40,
+      "question": "What is the purpose of the _Generic keyword (C11)?",
+      "options": [
+        "Creates generic functions",
+        "Enables type-generic programming",
+        "Generates code",
+        "Imports generics"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    }
+  ]
+}

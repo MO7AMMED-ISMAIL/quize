@@ -1,0 +1,354 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the correct syntax to output 'Hello World' in JavaScript?",
+      "options": [
+        "echo('Hello World');",
+        "print('Hello World');",
+        "console.log('Hello World');",
+        "printf('Hello World');"
+      ],
+      "correctAnswer": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "Which keyword is used to declare a variable in JavaScript?",
+      "options": ["var", "let", "const", "All of the above"],
+      "correctAnswer": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "question": "Which operator is used for strict equality comparison?",
+      "options": ["==", "===", "=", "!="],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "question": "How do you create a function in JavaScript?",
+      "options": ["function myFunction()", "def myFunction()", "create myFunction()", "func myFunction()"],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "question": "How do you call a function named 'myFunction'?",
+      "options": ["call myFunction()", "myFunction()", "execute myFunction()", "run myFunction()"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "question": "Which method is used to add an element to the end of an array?",
+      "options": ["add()", "push()", "append()", "insert()"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "question": "Which method is used to remove the last element from an array?",
+      "options": ["remove()", "pop()", "delete()", "removeLast()"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "question": "How do you write a comment in JavaScript?",
+      "options": ["<!-- comment -->", "// comment", "# comment", "/* comment"],
+      "correctAnswer": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "question": "Which method is used to convert a string to uppercase?",
+      "options": ["toUpperCase()", "upper()", "uppercase()", "toUpper()"],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "question": "What is the correct way to create an object in JavaScript?",
+      "options": ["var obj = {}", "var obj = []", "var obj = ()", "var obj = <>"],
+      "correctAnswer": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "question": "What is the difference between let and var?",
+      "options": ["No difference", "let has block scope, var has function scope", "var is deprecated", "let is faster"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 12,
+      "question": "What is a closure in JavaScript?",
+      "options": [
+        "A closed function",
+        "A function with access to outer scope",
+        "A private function",
+        "A callback function"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 13,
+      "question": "What is the purpose of the 'this' keyword?",
+      "options": [
+        "Refers to current object",
+        "Refers to parent object",
+        "Refers to global object",
+        "Refers to function"
+      ],
+      "correctAnswer": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "question": "What is an arrow function?",
+      "options": [
+        "A function with arrows",
+        "A shorter syntax for functions",
+        "A special function",
+        "A callback function"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 15,
+      "question": "What is the purpose of the spread operator (...)?",
+      "options": ["Spread values", "Expand iterables", "Copy arrays", "All of the above"],
+      "correctAnswer": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 16,
+      "question": "What is destructuring in JavaScript?",
+      "options": [
+        "Breaking code",
+        "Extracting values from arrays/objects",
+        "Deleting properties",
+        "Destroying objects"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "question": "What is the purpose of the map() method?",
+      "options": ["Create a map", "Transform array elements", "Find elements", "Filter elements"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "question": "What is the purpose of the filter() method?",
+      "options": ["Filter water", "Create new array with elements passing test", "Remove elements", "Sort elements"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 19,
+      "question": "What is the purpose of the reduce() method?",
+      "options": ["Reduce size", "Reduce array to single value", "Remove elements", "Simplify array"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "question": "What is a Promise in JavaScript?",
+      "options": [
+        "A guarantee",
+        "An object representing eventual completion of async operation",
+        "A callback",
+        "A function"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "question": "What is the purpose of async/await?",
+      "options": [
+        "Asynchronous programming",
+        "Write asynchronous code synchronously",
+        "Wait for promises",
+        "All of the above"
+      ],
+      "correctAnswer": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 22,
+      "question": "What is the difference between == and ===?",
+      "options": ["No difference", "== checks value, === checks value and type", "=== is faster", "== is deprecated"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 23,
+      "question": "What is the purpose of the typeof operator?",
+      "options": ["Type conversion", "Check data type", "Define type", "Cast type"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 24,
+      "question": "What is event bubbling?",
+      "options": ["Events bubble up", "Event propagation from child to parent", "Creating events", "Event animation"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 25,
+      "question": "What is the purpose of preventDefault()?",
+      "options": ["Prevent errors", "Prevent default browser behavior", "Stop events", "Cancel actions"],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 26,
+      "question": "What is the event loop in JavaScript?",
+      "options": [
+        "A loop for events",
+        "Mechanism for handling asynchronous operations",
+        "Event handler",
+        "Callback queue"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 27,
+      "question": "What is the difference between call, apply, and bind?",
+      "options": ["No difference", "Different ways to set 'this' context", "Different speeds", "Different syntax"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 28,
+      "question": "What is prototypal inheritance?",
+      "options": [
+        "Prototype pattern",
+        "Objects inherit from other objects",
+        "Class inheritance",
+        "Function inheritance"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 29,
+      "question": "What is the purpose of Object.create()?",
+      "options": ["Create objects", "Create object with specified prototype", "Copy objects", "Clone objects"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 30,
+      "question": "What is a generator function?",
+      "options": [
+        "Generates code",
+        "Function that can pause and resume execution",
+        "Creates generators",
+        "Produces values"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 31,
+      "question": "What is the purpose of Symbol in JavaScript?",
+      "options": ["Create symbols", "Create unique identifiers", "Define constants", "Create primitives"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 32,
+      "question": "What is a Proxy in JavaScript?",
+      "options": [
+        "Network proxy",
+        "Object that intercepts operations on another object",
+        "Wrapper object",
+        "Virtual object"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 33,
+      "question": "What is the purpose of WeakMap?",
+      "options": ["Weak references", "Map with weak key references", "Temporary storage", "Cache"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 34,
+      "question": "What is the difference between microtasks and macrotasks?",
+      "options": ["Size difference", "Different priority in event loop", "Different types", "Different speeds"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 35,
+      "question": "What is the purpose of Reflect API?",
+      "options": ["Reflection", "Provide methods for interceptable operations", "Mirror objects", "Inspect code"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 36,
+      "question": "What is tail call optimization?",
+      "options": [
+        "Optimize tails",
+        "Optimize recursive calls in tail position",
+        "Speed optimization",
+        "Memory optimization"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 37,
+      "question": "What is the purpose of the Intl object?",
+      "options": [
+        "Internal functions",
+        "Internationalization and localization",
+        "Integer operations",
+        "Interface definitions"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 38,
+      "question": "What is a module in JavaScript?",
+      "options": ["A module", "Reusable piece of code with own scope", "A library", "A package"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 39,
+      "question": "What is the purpose of the Temporal API?",
+      "options": ["Temporary storage", "Modern date and time handling", "Time travel", "Temporal data"],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 40,
+      "question": "What is the difference between shallow and deep copy?",
+      "options": [
+        "Depth difference",
+        "Shallow copies references, deep copies values recursively",
+        "Speed difference",
+        "Memory difference"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "hard"
+    }
+  ]
+}
